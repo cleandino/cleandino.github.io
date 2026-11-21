@@ -16,6 +16,16 @@ const translations = {
             feature5: "🔤 Pinyin with tone marks, plus pinyin search — type \"hao\" to find 好",
             feature6: "🔀 Confusable words quiz: 649 homophone pairs and 2,100+ tone pairs"
         },
+        themeTune: {
+            name: "Theme Tune: Music Player",
+            tagline: "Your music, offline, in the look you pick",
+            description: "Theme Tune plays the music you already own. Bring songs from your Dropbox, from a computer over Wi-Fi, or from your device, and listen offline in a spinning CD, an LP turntable, a cassette, a retro 70s hi-fi or an ink-wash scroll. Google Drive support is coming soon.",
+            feature1: "🎨 Five themes that change the whole app — one purchase unlocks them all",
+            feature2: "☁️ Connect Dropbox, browse your folders and download the songs you choose (Google Drive coming soon)",
+            feature3: "📡 Send files from a computer over Wi-Fi, or use iTunes file sharing and the Files app",
+            feature4: "🎧 Offline playback with lock screen controls, playlists, folders, sleep timer and speed control",
+            feature5: "🔒 No account and no server of ours — your files stay on your device"
+        },
         bearTocfl: {
             name: "Bear TOCFL - 台灣華語",
             tagline: "Taiwan Mandarin for the TOCFL Exam",
@@ -128,6 +138,16 @@ const translations = {
             feature4: "⚡ 60秒のスピードクイズで集中特訓",
             feature5: "🔤 声調記号付きピンイン表示、ピンイン検索対応（「hao」で好が見つかります）",
             feature6: "🔀 紛らわしい単語クイズ：同音異字649組、声調だけが違う2,100組以上"
+        },
+        themeTune: {
+            name: "Theme Tune: 音楽プレーヤー",
+            tagline: "自分の音楽を、オフラインで、好きな見た目で",
+            description: "Theme Tuneは、あなたが持っている音楽を再生するアプリです。Dropbox、Wi-Fi経由のパソコン、端末から曲を取り込み、回転するCD、LPターンテーブル、カセット、70年代風レトロ、水墨画の掛け軸の見た目でオフライン再生できます。Google Driveにも近日対応予定です。",
+            feature1: "🎨 アプリ全体が変わる5つのテーマ — 1回の購入ですべて解放",
+            feature2: "☁️ Dropboxに接続してフォルダを閲覧し、選んだ曲をダウンロード（Google Driveは近日対応）",
+            feature3: "📡 Wi-Fiでパソコンからファイルを送信、またはiTunesファイル共有・ファイルアプリで追加",
+            feature4: "🎧 ロック画面操作に対応したオフライン再生、プレイリスト、フォルダ、スリープタイマー、再生速度",
+            feature5: "🔒 アカウント不要・自社サーバーなし — ファイルは端末の中だけに"
         },
         bearTocfl: {
             name: "Bear TOCFL - 台湾華語",
@@ -242,6 +262,16 @@ const translations = {
             feature5: "🔤 성조 표기 병음과 병음 검색 — \"hao\" 입력으로 好 찾기",
             feature6: "🔀 헷갈리는 단어 퀴즈: 동음이의 649쌍, 성조만 다른 2,100쌍 이상"
         },
+        themeTune: {
+            name: "Theme Tune: 음악 플레이어",
+            tagline: "내 음악을, 오프라인으로, 원하는 모습으로",
+            description: "Theme Tune은 이미 가지고 있는 음악을 재생하는 앱입니다. Dropbox, Wi-Fi로 연결한 컴퓨터, 기기에서 곡을 가져와 돌아가는 CD, LP 턴테이블, 카세트, 70년대 레트로 오디오, 수묵화 족자 모습으로 오프라인 재생할 수 있습니다. Google Drive도 곧 지원합니다.",
+            feature1: "🎨 앱 전체가 바뀌는 테마 5종 — 한 번 구매로 모두 열림",
+            feature2: "☁️ Dropbox를 연결해 폴더를 둘러보고 원하는 곡만 받기 (Google Drive 곧 지원)",
+            feature3: "📡 Wi-Fi로 컴퓨터에서 파일 보내기, iTunes 파일 공유·파일 앱도 지원",
+            feature4: "🎧 잠금화면 조작이 되는 오프라인 재생, 재생목록, 폴더, 수면 타이머, 재생 속도",
+            feature5: "🔒 계정 없음·자체 서버 없음 — 파일은 기기 안에만"
+        },
         bearTocfl: {
             name: "Bear TOCFL - 대만 중국어",
             tagline: "TOCFL 시험을 위한 대만 화어",
@@ -354,6 +384,16 @@ const translations = {
             feature4: "⚡ Trắc nghiệm tốc độ 60 giây để luyện tập nhanh",
             feature5: "🔤 Pinyin có dấu thanh và tìm kiếm bằng pinyin — gõ \"hao\" để tìm 好",
             feature6: "🔀 Đố vui từ dễ nhầm: 649 cặp đồng âm và hơn 2.100 cặp chỉ khác thanh điệu"
+        },
+        themeTune: {
+            name: "Theme Tune: Trình phát nhạc",
+            tagline: "Nhạc của bạn, ngoại tuyến, theo giao diện bạn chọn",
+            description: "Theme Tune phát nhạc mà bạn đã có. Thêm bài hát từ Dropbox, từ máy tính qua Wi-Fi hoặc từ thiết bị, rồi nghe ngoại tuyến với giao diện đĩa CD đang quay, mâm đĩa than LP, băng cassette, dàn âm thanh retro thập niên 70 hoặc cuộn tranh thủy mặc. Sắp hỗ trợ Google Drive.",
+            feature1: "🎨 Năm giao diện thay đổi toàn bộ ứng dụng — mua một lần mở khóa tất cả",
+            feature2: "☁️ Kết nối Dropbox, duyệt thư mục và tải về những bài bạn chọn (sắp hỗ trợ Google Drive)",
+            feature3: "📡 Gửi tệp từ máy tính qua Wi-Fi, hoặc dùng chia sẻ tệp iTunes và ứng dụng Tệp",
+            feature4: "🎧 Phát ngoại tuyến với điều khiển trên màn hình khóa, danh sách phát, thư mục, hẹn giờ ngủ và tốc độ phát",
+            feature5: "🔒 Không cần tài khoản, không có máy chủ riêng — tệp chỉ nằm trên thiết bị của bạn"
         },
         bearTocfl: {
             name: "Bear TOCFL - Hoa ngữ Đài Loan",
@@ -468,6 +508,16 @@ const translations = {
             feature5: "🔤 带声调的拼音显示，支持拼音搜索——输入\"hao\"即可找到好",
             feature6: "🔀 易混词测验：649 组同音字词，以及 2,100+ 组仅声调不同的词对"
         },
+        themeTune: {
+            name: "Theme Tune：音乐播放器",
+            tagline: "你的音乐，离线播放，换上你喜欢的样子",
+            description: "Theme Tune 播放你已经拥有的音乐。可从 Dropbox、通过 Wi-Fi 从电脑或从设备导入歌曲，并以旋转的 CD、LP 黑胶唱机、磁带、70 年代复古音响或水墨卷轴的样子离线播放。即将支持 Google Drive。",
+            feature1: "🎨 改变整个应用外观的五种主题 — 一次购买全部解锁",
+            feature2: "☁️ 连接 Dropbox，浏览文件夹并下载你选择的歌曲（即将支持 Google Drive）",
+            feature3: "📡 通过 Wi-Fi 从电脑发送文件，或使用 iTunes 文件共享和“文件”应用",
+            feature4: "🎧 支持锁屏控制的离线播放、播放列表、文件夹、睡眠定时和播放速度",
+            feature5: "🔒 无需账号，没有我们的服务器 — 文件只保存在你的设备上"
+        },
         bearTocfl: {
             name: "Bear TOCFL - 台湾华语",
             tagline: "备考TOCFL的台湾华语",
@@ -581,6 +631,16 @@ const translations = {
             feature5: "🔤 Pinyin dengan tanda nada dan pencarian pinyin — ketik \"hao\" untuk menemukan 好",
             feature6: "🔀 Kuis kata membingungkan: 649 pasangan homofon dan 2.100+ pasangan yang hanya beda nada"
         },
+        themeTune: {
+            name: "Theme Tune: Pemutar Musik",
+            tagline: "Musikmu, offline, dengan tampilan pilihanmu",
+            description: "Theme Tune memutar musik yang sudah kamu miliki. Tambahkan lagu dari Dropbox, dari komputer lewat Wi-Fi, atau dari perangkat, lalu dengarkan secara offline dengan tampilan CD berputar, pemutar piringan hitam LP, kaset, hi-fi retro tahun 70-an, atau gulungan lukisan tinta. Dukungan Google Drive segera hadir.",
+            feature1: "🎨 Lima tema yang mengubah seluruh aplikasi — sekali beli, semua terbuka",
+            feature2: "☁️ Hubungkan Dropbox, jelajahi folder, dan unduh lagu yang kamu pilih (Google Drive segera hadir)",
+            feature3: "📡 Kirim file dari komputer lewat Wi-Fi, atau gunakan berbagi file iTunes dan aplikasi File",
+            feature4: "🎧 Putar offline dengan kontrol layar kunci, playlist, folder, timer tidur, dan kecepatan putar",
+            feature5: "🔒 Tanpa akun dan tanpa server kami — file tetap di perangkatmu"
+        },
         bearTocfl: {
             name: "Bear TOCFL - Mandarin Taiwan",
             tagline: "Mandarin Taiwan untuk Ujian TOCFL",
@@ -693,6 +753,16 @@ const translations = {
             feature4: "⚡ แบบทดสอบเร็ว 60 วินาที ฝึกฝนแบบเข้มข้น",
             feature5: "🔤 พินอินพร้อมเครื่องหมายวรรณยุกต์ และค้นหาด้วยพินอิน พิมพ์ \"hao\" เพื่อหา 好",
             feature6: "🔀 ควิซคำที่สับสน: คู่คำพ้องเสียง 649 คู่ และคู่คำที่ต่างกันแค่วรรณยุกต์ 2,100+ คู่"
+        },
+        themeTune: {
+            name: "Theme Tune: เครื่องเล่นเพลง",
+            tagline: "เพลงของคุณ ฟังแบบออฟไลน์ ในหน้าตาที่คุณเลือก",
+            description: "Theme Tune เล่นเพลงที่คุณมีอยู่แล้ว นำเพลงเข้ามาจาก Dropbox จากคอมพิวเตอร์ผ่าน Wi-Fi หรือจากอุปกรณ์ แล้วฟังแบบออฟไลน์ในหน้าตาแผ่น CD ที่หมุน เครื่องเล่นแผ่นเสียง LP เทปคาสเซ็ต เครื่องเสียงเรโทรยุค 70 หรือม้วนภาพวาดหมึกจีน รองรับ Google Drive เร็วๆ นี้",
+            feature1: "🎨 ธีม 5 แบบที่เปลี่ยนทั้งแอป — ซื้อครั้งเดียวปลดล็อกทั้งหมด",
+            feature2: "☁️ เชื่อมต่อ Dropbox เรียกดูโฟลเดอร์ และดาวน์โหลดเพลงที่เลือก (Google Drive เร็วๆ นี้)",
+            feature3: "📡 ส่งไฟล์จากคอมพิวเตอร์ผ่าน Wi-Fi หรือใช้การแชร์ไฟล์ iTunes และแอปไฟล์",
+            feature4: "🎧 เล่นออฟไลน์พร้อมควบคุมจากหน้าจอล็อก เพลย์ลิสต์ โฟลเดอร์ ตั้งเวลาปิด และความเร็วการเล่น",
+            feature5: "🔒 ไม่ต้องมีบัญชี และไม่มีเซิร์ฟเวอร์ของเรา — ไฟล์อยู่ในอุปกรณ์ของคุณเท่านั้น"
         },
         bearTocfl: {
             name: "Bear TOCFL - ภาษาจีนไต้หวัน",
