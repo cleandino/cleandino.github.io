@@ -66,6 +66,16 @@ const translations = {
             feature4: "🔤 IPA for every word, read aloud with a France or Québec accent",
             feature5: "🔎 Search without accents: type ecole to find école"
         },
+        stachi: {
+            name: "German Vocabulary – Stachi",
+            tagline: "5,076 words · der / die / das · CEFR A1–B2",
+            description: "Learn the German words you actually need for daily life, work, the integration course and German exams. Every word comes with its article, plural, IPA and an example sentence translated into your language.",
+            feature1: "📚 5,076 words across CEFR A1, A2, B1 and B2",
+            feature2: "🎨 der / die / das in colour, plus an article quiz to lock them in",
+            feature3: "📝 Plurals and verb forms on every card (fährt · fuhr · ist gefahren)",
+            feature4: "🔤 IPA for every word, read aloud in German",
+            feature5: "🎯 Smart review (SRS) with automatic wrong-answer notes"
+        },
         age: {
             name: "Age Calculator",
             tagline: "Precise Age Calculation at Your Fingertips",
@@ -188,6 +198,16 @@ const translations = {
             feature3: "👂 似た発音のクイズ：mer / mère / maire、vin / vent",
             feature4: "🔤 全単語にIPA付き、フランスまたはケベックのアクセントで読み上げ",
             feature5: "🔎 アクセント記号なしで検索：ecole と入力すると école が見つかります"
+        },
+        stachi: {
+            name: "German Vocabulary – Stachi",
+            tagline: "5,076語 · der / die / das · CEFR A1–B2",
+            description: "日常生活・仕事・統合コース・ドイツ語試験で本当に使うドイツ語単語を学べます。すべての単語に冠詞・複数形・IPA・あなたの言語に訳された例文が付いています。",
+            feature1: "📚 CEFR A1・A2・B1・B2 の5,076語",
+            feature2: "🎨 der / die / das を色で区別、冠詞クイズで定着",
+            feature3: "📝 すべてのカードに複数形と動詞の変化（fährt · fuhr · ist gefahren）",
+            feature4: "🔤 全単語にIPA、ドイツ語の音声付き",
+            feature5: "🎯 スマート復習（SRS）と自動の間違いノート"
         },
         age: {
             name: "年齢計算機",
@@ -312,6 +332,16 @@ const translations = {
             feature4: "🔤 모든 단어에 IPA 제공, 프랑스·퀘벡 억양으로 읽어줘요",
             feature5: "🔎 악센트 없이 검색: ecole 입력하면 école 검색"
         },
+        stachi: {
+            name: "German Vocabulary – Stachi",
+            tagline: "5,076단어 · der / die / das · CEFR A1–B2",
+            description: "일상생활·일·통합 과정·독일어 시험에 실제로 필요한 독일어 단어를 배웁니다. 모든 단어에 관사·복수형·IPA와 내 언어로 번역된 예문이 함께 나옵니다.",
+            feature1: "📚 CEFR A1·A2·B1·B2 5,076단어",
+            feature2: "🎨 der / die / das 를 색으로 구분, 관사 퀴즈로 굳히기",
+            feature3: "📝 모든 카드에 복수형과 동사 변화(fährt · fuhr · ist gefahren)",
+            feature4: "🔤 모든 단어에 IPA, 독일어 발음 듣기",
+            feature5: "🎯 스마트 복습(SRS)과 자동 오답 노트"
+        },
         age: {
             name: "만나이 계산기",
             tagline: "정확한 나이 계산을 손쉽게",
@@ -434,6 +464,16 @@ const translations = {
             feature3: "👂 Đố vui từ phát âm giống nhau: mer / mère / maire, vin / vent",
             feature4: "🔤 Có IPA cho mọi từ, đọc to bằng giọng Pháp hoặc Québec",
             feature5: "🔎 Tìm kiếm không cần dấu: gõ ecole để tìm école"
+        },
+        stachi: {
+            name: "German Vocabulary – Stachi",
+            tagline: "5.076 từ · der / die / das · CEFR A1–B2",
+            description: "Học những từ tiếng Đức bạn thật sự cần cho cuộc sống hằng ngày, công việc, khóa hội nhập và các kỳ thi tiếng Đức. Mỗi từ đều có mạo từ, số nhiều, IPA và câu ví dụ được dịch sang ngôn ngữ của bạn.",
+            feature1: "📚 5.076 từ thuộc CEFR A1, A2, B1 và B2",
+            feature2: "🎨 der / die / das phân biệt bằng màu, kèm bài kiểm tra mạo từ để nhớ lâu",
+            feature3: "📝 Số nhiều và biến đổi động từ trên mỗi thẻ (fährt · fuhr · ist gefahren)",
+            feature4: "🔤 IPA cho mọi từ, có phát âm tiếng Đức",
+            feature5: "🎯 Ôn tập thông minh (SRS) với sổ lỗi sai tự động"
         },
         age: {
             name: "Máy tính tuổi",
@@ -558,6 +598,16 @@ const translations = {
             feature4: "🔤 每个单词都有 IPA，可用法国或魁北克口音朗读",
             feature5: "🔎 无需重音符号即可搜索：输入 ecole 就能找到 école"
         },
+        stachi: {
+            name: "German Vocabulary – Stachi",
+            tagline: "5,076 个单词 · der / die / das · CEFR A1–B2",
+            description: "学习日常生活、工作、融入课程和德语考试中真正用得到的德语单词。每个单词都附有冠词、复数、IPA 以及译成你的语言的例句。",
+            feature1: "📚 涵盖 CEFR A1、A2、B1、B2 的 5,076 个单词",
+            feature2: "🎨 用颜色区分 der / die / das，并用冠词测验巩固",
+            feature3: "📝 每张卡片都有复数和动词变化（fährt · fuhr · ist gefahren）",
+            feature4: "🔤 每个单词都有 IPA，并可听德语发音",
+            feature5: "🎯 智能复习（SRS）和自动错题本"
+        },
         age: {
             name: "年龄计算器",
             tagline: "精确年龄计算触手可及",
@@ -681,6 +731,16 @@ const translations = {
             feature4: "🔤 IPA untuk setiap kata, dibacakan dengan aksen Prancis atau Québec",
             feature5: "🔎 Cari tanpa aksen: ketik ecole untuk menemukan école"
         },
+        stachi: {
+            name: "German Vocabulary – Stachi",
+            tagline: "5.076 kata · der / die / das · CEFR A1–B2",
+            description: "Pelajari kata-kata bahasa Jerman yang benar-benar Anda butuhkan untuk kehidupan sehari-hari, pekerjaan, kursus integrasi, dan ujian bahasa Jerman. Setiap kata dilengkapi artikel, bentuk jamak, IPA, dan contoh kalimat yang diterjemahkan ke bahasa Anda.",
+            feature1: "📚 5.076 kata dari CEFR A1, A2, B1, dan B2",
+            feature2: "🎨 der / die / das dibedakan dengan warna, plus kuis artikel agar melekat",
+            feature3: "📝 Bentuk jamak dan perubahan kata kerja di setiap kartu (fährt · fuhr · ist gefahren)",
+            feature4: "🔤 IPA untuk setiap kata, dengan pelafalan bahasa Jerman",
+            feature5: "🎯 Ulasan pintar (SRS) dengan catatan jawaban salah otomatis"
+        },
         age: {
             name: "Kalkulator Usia",
             tagline: "Perhitungan usia yang tepat di ujung jari",
@@ -803,6 +863,16 @@ const translations = {
             feature3: "👂 แบบทดสอบคำเสียงคล้าย: mer / mère / maire, vin / vent",
             feature4: "🔤 มี IPA ทุกคำ อ่านออกเสียงด้วยสำเนียงฝรั่งเศสหรือควิเบก",
             feature5: "🔎 ค้นหาโดยไม่ต้องใส่เครื่องหมายเน้นเสียง: พิมพ์ ecole เพื่อหา école"
+        },
+        stachi: {
+            name: "German Vocabulary – Stachi",
+            tagline: "5,076 คำ · der / die / das · CEFR A1–B2",
+            description: "เรียนคำศัพท์ภาษาเยอรมันที่ใช้จริงในชีวิตประจำวัน การทำงาน หลักสูตรบูรณาการ และการสอบภาษาเยอรมัน ทุกคำมีคำนำหน้านาม รูปพหูพจน์ IPA และประโยคตัวอย่างที่แปลเป็นภาษาของคุณ",
+            feature1: "📚 5,076 คำ ครอบคลุม CEFR A1, A2, B1 และ B2",
+            feature2: "🎨 แยก der / die / das ด้วยสี พร้อมแบบทดสอบคำนำหน้านามให้จำแม่น",
+            feature3: "📝 รูปพหูพจน์และการผันกริยาในทุกการ์ด (fährt · fuhr · ist gefahren)",
+            feature4: "🔤 IPA ทุกคำ พร้อมเสียงอ่านภาษาเยอรมัน",
+            feature5: "🎯 ทบทวนอัจฉริยะ (SRS) พร้อมสมุดจดข้อผิดอัตโนมัติ"
         },
         age: {
             name: "เครื่องคำนวณอายุ",
