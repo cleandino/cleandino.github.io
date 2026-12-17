@@ -49,7 +49,7 @@
 
             <div class="dd-section">
                 <h2>What the tool accesses</h2>
-                <ul><li><strong>Authorization tokens</strong>: issued by Google when the channel owner approves access. The tool never sees or asks for a Google password.</li><li><strong>Channel name</strong>: read before each upload to confirm that the right channel is connected.</li><li><strong>Videos we upload</strong>: the video file, title, description, tags, translations, visibility and scheduled time that we provide, and the video ID and status YouTube returns.</li></ul>
+                <ul><li><strong>Authorization tokens</strong>: issued by Google when the channel owner approves access. The tool never sees or asks for a Google password.</li><li><strong>Channel name</strong>: read before each upload to confirm that the right channel is connected.</li><li><strong>Videos we upload</strong>: the video file, cover image, title, description, tags, translations, visibility and scheduled time that we provide, and the video ID, processing status, visibility and scheduled time YouTube returns.</li></ul>
                 <p>It does not read viewers' data, comments, watch history, subscriber lists or analytics.</p>
             </div>
 
@@ -61,12 +61,12 @@
 
             <div class="dd-section">
                 <h2>Sharing</h2>
-                <p>We do not sell or share this data. Apart from the requests the tool sends to Google and YouTube, nothing leaves our computer. The tool shows no ads, has no third-party content, and uses no cookies, analytics or tracking.</p>
+                <p>We do not sell or share this data. Apart from the requests the tool sends to Google and YouTube, the only thing that leaves our computer is a message to our own private Telegram chat, with the video we uploaded, its title, its scheduled time and its link, so that we can review it before it is published. The tool shows no ads, has no third-party content, and uses no cookies, analytics or tracking.</p>
             </div>
 
             <div class="dd-section">
                 <h2>Storage and security</h2>
-                <ul><li>Authorization tokens are kept in a separate file for each channel on one computer operated by CleanDino, readable only by the account that runs the tool. They are never placed in our source code repository or on a server.</li><li>The channel name, video ID and upload status are shown on screen. The tool does not save them.</li><li>All requests to Google use encrypted connections (HTTPS).</li></ul>
+                <ul><li>Authorization tokens are kept in a separate file for each channel on one computer operated by CleanDino, readable only by the account that runs the tool. They are never placed in our source code repository or on a server.</li><li>The channel name is shown on screen and not saved.</li><li>The ID, title and upload status of each video we upload are kept in one file on the same computer, so that we do not upload a video twice. The ID and title are deleted within 30 days.</li><li>All requests to Google use encrypted connections (HTTPS).</li></ul>
             </div>
 
             <div class="dd-section" id="revoke">
