@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-app="tocfl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Bear TOCFL Vocab</title>
+<title>CleanDino</title>
 <style>
 body{font-family:-apple-system,system-ui,sans-serif;margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f6f4ef;color:#222}
 main{text-align:center;padding:24px}
@@ -13,22 +13,11 @@ a{display:block;margin:12px auto;padding:14px 20px;max-width:260px;border-radius
 </head>
 <body>
 <main>
-<p>Bear TOCFL Vocab</p>
-<a id="ios" href="https://apps.apple.com/app/id6802879713">App Store</a>
-<a id="aos" href="https://play.google.com/store/apps/details?id=com.cleandino.bear_tocfl_vocab">Google Play</a>
+<p id="name"></p>
+<a id="ios" href="https://apps.apple.com/">App Store</a>
+<a id="aos" href="https://play.google.com/store">Google Play</a>
 </main>
-<script>
-(function(){
-  var p=new URLSearchParams(location.search);
-  var src=(p.get('src')||'web').replace(/[^a-z0-9_-]/gi,'').slice(0,20)||'web';
-  var ios='https://apps.apple.com/app/id6802879713?ct='+src;
-  var aos='https://play.google.com/store/apps/details?id=com.cleandino.bear_tocfl_vocab&referrer='+encodeURIComponent('utm_source='+src+'&utm_medium=social&utm_campaign=tocfl_shorts');
-  document.getElementById('ios').href=ios;
-  document.getElementById('aos').href=aos;
-  var ua=navigator.userAgent||'';
-  if(/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&'ontouchend' in document)) location.replace(ios);
-  else if(/Android/i.test(ua)) location.replace(aos);
-})();
-</script>
+<script src="../config.js"></script>
+<script src="../go.js"></script>
 </body>
 </html>
