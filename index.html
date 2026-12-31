@@ -210,7 +210,7 @@
             <h2>Welcome</h2>
             <p>"CleanDino" (hereinafter "we") explains here what information our apps collect, why we collect it, and how it is protected.</p>
             <p>This policy applies to all CleanDino apps, including Filmstampr, MyURLs, our seven <a href="#vocabulary-apps">vocabulary apps</a> (JLPT, TOPIK, HSK, TOCFL, French, German and Spanish), Age Calculator, Korean Area Calculator, Rush Hour Kitchen, and Theme Tune.</p>
-            <p>Our apps are built to keep your data on your device wherever possible. Several collect nothing beyond what is needed to show ads, and one collects nothing at all. Where an app can upload your data, it is almost always for a feature you turn on yourself. The main exceptions are usage statistics, the anonymous account in Age Calculator, and the vocabulary apps, which send us the words and corrections you write unless you turn that off, and send purchase records to our server so it can check them. The <a href="#app-specific">App-Specific Data</a> section spells this out app by app.</p>
+            <p>Our apps are built to keep your data on your device wherever possible. Several collect nothing beyond what is needed to show ads, and one collects nothing at all. Where an app can upload your data, it is almost always for a feature you turn on yourself. The main exceptions are usage statistics and the vocabulary apps, which send us the words and corrections you write unless you turn that off, and send purchase records to our server so it can check them. The <a href="#app-specific">App-Specific Data</a> section spells this out app by app.</p>
 
             <h2>Information Collection and Use</h2>
             <p>This policy covers all CleanDino apps. Our apps differ in what they collect, so this policy is written in two parts: the sections below apply generally, and the <a href="#app-specific">App-Specific Data</a> section states exactly what each individual app collects. Where the two differ, the app-specific section governs.</p>
@@ -319,12 +319,10 @@
 
             <h3>Age Calculator</h3>
             <ul>
-                <li><strong>Birth dates you enter</strong> — stored on your device for the age and birthday features. They are not uploaded, except as described next.</li>
-                <li><strong>Anonymous account</strong> — when the app starts, it signs in to an anonymous Firebase account. This account holds no name, email, or contact details; it exists so our server can tell that a request comes from a genuine copy of the app. Creating it involves a network request at launch.</li>
-                <li><strong>Horoscope</strong> — when you request a horoscope, the app sends the relevant birth date, the zodiac sign, and your language setting to our own server, which generates the reading and sends it back.</li>
-                <li><strong>Tarot</strong> — when you draw a tarot reading, the app sends the drawn card numbers and your language setting to our own server to generate the reading. No birth date is sent for tarot.</li>
-                <li>These readings are generated on our own server. We do not use this data to build a profile of you, and we do not share it with advertisers.</li>
-                <li>Uses AdMob, Firebase Authentication, Cloud Functions and Firebase App Check. Does not use analytics or crash reporting.</li>
+                <li><strong>Birth dates you enter</strong> — stored on your device for the age and birthday features. They are not uploaded, except by versions 1.4.0 and earlier as described below.</li>
+                <li><strong>Usage statistics</strong> — the app sends app events (for example which screens you opened, or whether you shared a result or saved a birthday to your list), a random app-instance ID, app version, device model and a rough region derived from your IP address to Google Analytics for Firebase. Versions that include AdMob may also send the advertising ID where your device allows it. The birth dates and names you enter are not sent to Google Analytics.</li>
+                <li><strong>Versions 1.4.0 and earlier</strong> — these versions also sign in to an anonymous Firebase account when the app starts. It is a random ID with no name, email or contact details. They offered horoscope and tarot readings. When you asked for one, the app sent our server the birth date, zodiac sign and app language (horoscope) or the card numbers and app language (tarot). Our server passed the birth date and zodiac sign, or the card names, to OpenAI, which wrote the reading. That service ended on December 31, 2026. If an old version still sends a request, our server rejects it and does not store its contents. The server's request log keeps the time and your IP address for 30 days.</li>
+                <li>Uses Firebase Analytics. Does not use crash reporting. On Android, version 1.4.2 (December 2026) and later do not use AdMob. Earlier Android versions and iPhone versions up to 1.4.1 do.</li>
             </ul>
 
             <h3>Korean Area Calculator</h3>
